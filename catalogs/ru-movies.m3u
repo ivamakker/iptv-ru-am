@@ -1,0 +1,62 @@
+#EXTM3U
+# Русские · Кино — 28 каналов (из основного плейлиста)
+# Проверено: 2026-12-25 (ffmpeg decode + HLS-сегменты; см. docs/VALIDATION.md)
+# Репозиторий: https://github.com/ivamakker/iptv-ru-am
+# Права на каналы, логотипы и контент принадлежат вещателям; файл содержит только публичные ссылки.
+# Полный плейлист: ../iptv-ru-am.m3u | Источники: ../docs/SOURCES.md
+#EXTINF:-1 tvg-id="ANTENNAAmoral.ru" tvg-name="ANTENNA Amoral" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="115" group-title="Русские · Кино",ANTENNA Аморал
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAMartialArts.ru" tvg-name="ANTENNA Martial Arts" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="116" group-title="Русские · Кино",ANTENNA Боевые искусства
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAWesterns.ru" tvg-name="ANTENNA Westerns" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="117" group-title="Русские · Кино",ANTENNA Вестерны
+https://live.antenna-tv.com/vesterny/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAWar.ru" tvg-name="ANTENNA War" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="118" group-title="Русские · Кино",ANTENNA Военные
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHollywoodClassics.ru" tvg-name="ANTENNA Hollywood Classics" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="119" group-title="Русские · Кино",ANTENNA Голливудская классика
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNADetective.ru" tvg-name="ANTENNA Detective" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="120" group-title="Русские · Кино",ANTENNA Детективы
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHistoryMovies.ru" tvg-name="ANTENNA History Movies" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="121" group-title="Русские · Кино",ANTENNA История
+https://live.antenna-tv.com/istoriya/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNA2000sMovies.ru" tvg-name="ANTENNA 2000s Movies" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="122" group-title="Русские · Кино",ANTENNA Кино 2000-х
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNA70sMovies.ru" tvg-name="ANTENNA 70s Movies" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="123" group-title="Русские · Кино",ANTENNA Кино 70-х
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNA80sMovies.ru" tvg-name="ANTENNA 80s Movies" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="124" group-title="Русские · Кино",ANTENNA Кино 80-х
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAChinaHongKong.ru" tvg-name="ANTENNA China & Hong Kong" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="125" group-title="Русские · Кино",ANTENNA Китай и Гонконг
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAKoreanCinema.ru" tvg-name="ANTENNA Korean Cinema" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="126" group-title="Русские · Кино",ANTENNA Корейское кино
+https://live.antenna-tv.com/koreyskoe/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNACrime.ru" tvg-name="ANTENNA Crime" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="127" group-title="Русские · Кино",ANTENNA Криминал
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAMafiaGangsters.ru" tvg-name="ANTENNA Mafia & Gangsters" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="128" group-title="Русские · Кино",ANTENNA Мафия и гангстеры
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAMonstersZombies.ru" tvg-name="ANTENNA Monsters & Zombies" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="129" group-title="Русские · Кино",ANTENNA Монстры и зомби
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAGermanCinema.ru" tvg-name="ANTENNA German Cinema" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="130" group-title="Русские · Кино",ANTENNA Немецкое кино
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNANewReleases.ru" tvg-name="ANTENNA New Releases" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="131" group-title="Русские · Кино",ANTENNA Новинки
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNANoir.ru" tvg-name="ANTENNA Noir" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="132" group-title="Русские · Кино",ANTENNA Нуар
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAAdventure.ru" tvg-name="ANTENNA Adventure" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="133" group-title="Русские · Кино",ANTENNA Приключения
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHorror.ru" tvg-name="ANTENNA Horror" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="134" group-title="Русские · Кино",ANTENNA Ужасы
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNADisasterMovies.ru" tvg-name="ANTENNA Disaster Movies" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="135" group-title="Русские · Кино",ANTENNA Фильмы-катастрофы
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAFantasy.ru" tvg-name="ANTENNA Fantasy" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="136" group-title="Русские · Кино",ANTENNA Фэнтези
+https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAEpicsLegends.ru" tvg-name="ANTENNA Epics & Legends" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png" tvg-country="RU" tvg-language="Russian" tvg-chno="137" group-title="Русские · Кино",ANTENNA Эпосы и легенды
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1 tvg-id="SilkWayCinema.kz" tvg-name="Silk Way Cinema" tvg-logo="https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png" tvg-country="KZ" tvg-language="Russian" tvg-chno="138" group-title="Русские · Кино",Silk Way Cinema
+https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
+#EXTINF:-1 tvg-id="Muzhskoy.ru" tvg-name="Muzhskoy" tvg-logo="https://i.imgur.com/xyztpBf.png" tvg-country="RU" tvg-language="Russian" tvg-chno="139" group-title="Русские · Кино",Мужской
+https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Gorkogo.ru" tvg-name="Smotrim 100% Gorkogo" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/126/56.jpg" tvg-country="RU" tvg-language="Russian" tvg-chno="140" group-title="Русские · Кино",Смотрим 100% Горького
+https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Klassika.ru" tvg-name="Smotrim 100% Klassika" tvg-logo="https://i.imgur.com/aASNpKq.png" tvg-country="RU" tvg-language="Russian" tvg-chno="141" group-title="Русские · Кино",Смотрим 100% Классика
+https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
+#EXTINF:-1 tvg-id="HorosheeKino.ru" tvg-name="Horoshee Kino" tvg-logo="https://i.imgur.com/ZbOqfy4.png" tvg-country="RU" tvg-language="Russian" tvg-chno="142" group-title="Русские · Кино",Хорошее кино
+https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8

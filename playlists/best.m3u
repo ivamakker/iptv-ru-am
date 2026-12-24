@@ -1,0 +1,57 @@
+#EXTM3U
+# IPTV RU + AM — быстрый старт: 25 избранных каналов
+# Проверено: 2026-12-25 (ffmpeg decode + HLS-сегменты; см. docs/VALIDATION.md)
+# Репозиторий: https://github.com/ivamakker/iptv-ru-am
+# Права на каналы, логотипы и контент принадлежат вещателям; файл содержит только публичные ссылки.
+# Короткая подборка для первого знакомства. Полный основной плейлист: ../iptv-ru-am.m3u.
+# Все потоки проверены тем же методом, что и основной плейлист.
+#EXTINF:-1 tvg-id="360News.ru" tvg-name="360° News" tvg-logo="https://i.imgur.com/YXDeX8q.png" tvg-country="RU" tvg-language="Russian" tvg-chno="1" group-title="Русские · Новости и бизнес",360 Новости
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Mir24.ru" tvg-name="Mir 24" tvg-logo="https://i.imgur.com/dj9c8Yd.png" tvg-country="RU" tvg-language="Russian" tvg-chno="10" group-title="Русские · Новости и бизнес",Мир 24
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="Moskva24.ru" tvg-name="Moskva 24" tvg-logo="https://i.imgur.com/gXbUMVy.png" tvg-country="RU" tvg-language="Russian" tvg-chno="11" group-title="Русские · Новости и бизнес",Москва 24
+https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
+#EXTINF:-1 tvg-id="CurrentTimeTV.cz" tvg-name="Current Time TV" tvg-logo="https://i.imgur.com/hKo8ApU.png" tvg-country="CZ" tvg-language="Russian" tvg-chno="12" group-title="Русские · Новости и бизнес",Настоящее Время
+https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
+#EXTINF:-1 tvg-id="RBKTV.ru" tvg-name="RBK-TV" tvg-logo="https://i.imgur.com/CwhmJby.png" tvg-country="RU" tvg-language="Russian" tvg-chno="15" group-title="Русские · Новости и бизнес",РБК-ТВ
+http://online-video.rbc.ru/online2/rbctv.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" tvg-chno="16" group-title="Русские · Новости и бизнес",Россия-24
+https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
+#EXTINF:-1 tvg-id="360.ru" tvg-name="360°" tvg-logo="https://i.imgur.com/VTJqdoX.png" tvg-country="RU" tvg-language="Russian" tvg-chno="17" group-title="Русские · Общие",360°
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Zvezda.ru" tvg-name="Zvezda" tvg-logo="https://i.imgur.com/4PAcpfM.png" tvg-country="RU" tvg-language="Russian" tvg-chno="29" group-title="Русские · Общие",Звезда
+https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 tvg-id="Mir.ru" tvg-name="Mir" tvg-logo="https://i.imgur.com/AqWaJT8.png" tvg-country="RU" tvg-language="Russian" tvg-chno="34" group-title="Русские · Общие",Мир
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="NTV" tvg-logo="https://i.imgur.com/9r1BKzK.png" tvg-country="RU" tvg-language="Russian" tvg-chno="37" group-title="Русские · Общие",НТВ
+https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" tvg-chno="40" group-title="Русские · Общие",Россия-1
+https://live-gtrk.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="RTDocumentary.ru" tvg-name="RT Documentary" tvg-logo="https://i.imgur.com/aeu5zIC.png" tvg-country="RU" tvg-language="Russian" tvg-chno="174" group-title="Русские · Познавательные",RTД
+https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" tvg-country="RU" tvg-language="Russian" tvg-chno="186" group-title="Русские · Культура",Россия К HD
+https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+#EXTINF:-1 tvg-id="Soyuz.ru" tvg-name="Soyuz" tvg-logo="https://i.imgur.com/w3OewHc.png" tvg-country="RU" tvg-language="Russian" tvg-chno="203" group-title="Русские · Религия",Союз
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 tvg-id="Spas.ru" tvg-name="Spas" tvg-logo="https://i.imgur.com/yY39nMg.png" tvg-country="RU" tvg-language="Russian" tvg-chno="204" group-title="Русские · Религия",Спас
+https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
+#EXTINF:-1 tvg-id="Armenia1.am" tvg-name="Armenia 1 (H1)" tvg-logo="https://i.imgur.com/HIwJ4lc.png" tvg-country="AM" tvg-language="Armenian" tvg-chno="214" group-title="Армянские · Общие",Armenia 1 (H1)
+https://dash2.antik.sk/live/test_armenia/playlist.m3u8
+#EXTINF:-1 tvg-id="FirstChannelInternational.am" tvg-name="First Channel International" tvg-logo="https://m3uplayerpro.com/assets/logos/armenia-1.webp" tvg-country="AM" tvg-language="Armenian" tvg-chno="215" group-title="Армянские · Общие",First Channel International
+https://amtv.tulixcdn.com/amtv2/am2abr/index.m3u8
+#EXTINF:-1 tvg-id="ShantTV.am" tvg-name="Shant TV" tvg-logo="https://i.imgur.com/AyitGj7.png" tvg-country="AM" tvg-language="Armenian" tvg-chno="216" group-title="Армянские · Общие",Shant TV
+http://ott.watch/stream/7EXD3V8PQV/37.m3u8
+#EXTINF:-1 tvg-id="yerevantv.am" tvg-name="Yerevan TV" tvg-country="AM" tvg-language="Armenian" tvg-chno="217" group-title="Армянские · Общие",Yerevan TV
+https://cdn.hayastantv.com:8088/nor-hayastan/index.m3u8
+#EXTINF:-1 tvg-id="FirstChannelNews.am" tvg-name="First Channel News" tvg-logo="https://i.imgur.com/RlYJUH4.png" tvg-country="AM" tvg-language="Armenian" tvg-chno="218" group-title="Армянские · Новости",First Channel News
+https://amtvusdvr.tulix.tv/am3abr/index.m3u8
+#EXTINF:-1 tvg-id="ShoghakatTV.am" tvg-name="Shoghakat TV" tvg-logo="https://i.imgur.com/U6Bs4wt.png" tvg-country="AM" tvg-language="Armenian" tvg-chno="219" group-title="Армянские · Культура и религия",Shoghakat TV
+https://cdn.hayastantv.com:8088/shoghakat/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="KIIOLD101.us" tvg-name="KIIO-LD 10.1 (USArmenia)" tvg-logo="https://i.imgur.com/wkzwXFO.png" tvg-country="US" tvg-language="Armenian" tvg-chno="221" group-title="Армянские · Диаспора",KIIO-LD 10.1 (USArmenia)
+http://livestream.usatv.com/hls/master-iUSATVLIVENET.m3u8
+#EXTINF:-1 tvg-id="LuysTV.tr" tvg-name="Luys TV" tvg-logo="https://i.imgur.com/9EruWIQ.png" tvg-country="TR" tvg-language="Armenian" tvg-chno="222" group-title="Армянские · Диаспора",Luys TV
+https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="OTV.lb" tvg-name="OTV Lebanon" tvg-logo="https://i.imgur.com/toxFMeY.png" tvg-country="LB" tvg-language="Armenian" tvg-chno="223" group-title="Армянские · Диаспора",OTV Lebanon
+https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="TBNArmenia.us" tvg-name="TBN Armenia" tvg-logo="https://i.imgur.com/U5XsT3j.png" tvg-country="US" tvg-language="Armenian" tvg-chno="224" group-title="Армянские · Диаспора",TBN Armenia
+https://164475.gvideo.io/mpegts/164475_650646/master_mpegts.m3u8

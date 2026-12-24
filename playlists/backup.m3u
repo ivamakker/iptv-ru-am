@@ -1,0 +1,575 @@
+#EXTM3U
+# IPTV RU + AM — резервные потоки для каналов основного плейлиста
+# Проверено: 2026-12-25 (ffmpeg decode + HLS-сегменты; см. docs/VALIDATION.md)
+# Репозиторий: https://github.com/ivamakker/iptv-ru-am
+# Права на каналы, логотипы и контент принадлежат вещателям; файл содержит только публичные ссылки.
+# Те же каналы (tvg-id совпадает с основным плейлистом), альтернативные официальные/публичные потоки и сдвиги времени.
+# Если основной поток не открылся, попробуйте соответствующий резерв. Ссылки проверены тем же методом.
+#EXTINF:-1 tvg-id="360News.ru" tvg-name="360° News" tvg-logo="https://i.imgur.com/YXDeX8q.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",360 Новости — резерв 1 (1920x1080)
+https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
+#EXTINF:-1 tvg-id="Moskva24.ru" tvg-name="Moskva 24" tvg-logo="https://i.imgur.com/gXbUMVy.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Москва 24 — резерв 1 (1024x576)
+https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
+#EXTINF:-1 tvg-id="CurrentTimeTV.cz" tvg-name="Current Time TV" tvg-logo="https://i.imgur.com/hKo8ApU.png" tvg-country="CZ" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Настоящее Время — резерв 1 (1920x1080)
+https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/master.m3u8
+#EXTINF:-1 tvg-id="RBKTV.ru" tvg-name="RBK-TV" tvg-logo="https://i.imgur.com/CwhmJby.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",РБК-ТВ — резерв 1 (1024x576)
+https://online-video.rbc.ru/spb/rbctv_spb.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 1 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 2 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 3 (1920x1080)
+https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 4 (1920x1080)
+https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 5 (1280x720)
+https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 6 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/abakan/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 7 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/anadyr/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 8 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 9 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/astrahan/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 10 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/barnaul/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 11 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/belgorod/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 12 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/birobidgan/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 13 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 14 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/bryansk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 15 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 16 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 17 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/cherkessk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 18 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/chita/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 19 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/ekaterinburg/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 20 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/elista/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 21 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/gornoaltaysk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 22 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/grozniy/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 23 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/hantimansisk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 24 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/igevsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 25 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/irkutsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 26 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/ivanovo/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 27 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 28 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/kaluga/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 29 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/kazan/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 30 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/kemerovo/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 31 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/kirov/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 32 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/kisil/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 33 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/kostroma/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 34 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/krasnodar/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 35 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 36 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/kurgan/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 37 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/kursk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 38 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/lipetsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 39 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/magadan/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 40 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/mahachkala/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 41 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/maykop/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 42 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/murmansk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 43 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/nalchik/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 44 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/nazran/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 45 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 46 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 47 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/omsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 48 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/orel/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 49 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/orenburg/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 50 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/penza/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 51 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/perm/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 52 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/petropavlosk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 53 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/petrozavodsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 54 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/pskov/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 55 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/rostovdon/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 56 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/ryazan/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 57 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/salehad/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 58 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/samara/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 59 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/saransk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 60 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/saratov/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 61 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/siktivkar/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 62 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/simferopol/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 63 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/smolensk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 64 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/sochi/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 65 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/spb/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 66 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/stavropol/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 67 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/tambov/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 68 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/tomsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 69 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/tula/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 70 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/tumen/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 71 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/tver/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 72 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/ufa/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 73 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/ugnosahalinsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 74 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/ulanude/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 75 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/ulyanovsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 76 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/velikiy-novgorod/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 77 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 78 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/vladimir/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 79 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/vladivostok/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 80 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 81 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/vologda/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 82 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/voroneg/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 83 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/yakutsk/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 84 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/yaroslavl/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 85 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Новости и бизнес · резерв",Россия-24 — резерв 86 (1024x576)
+https://stream.smotrim.ru/hls2/russia24_int/playlist_3.m3u8
+#EXTINF:-1 tvg-id="360.ru" tvg-name="360°" tvg-logo="https://i.imgur.com/VTJqdoX.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",360° — резерв 1 (1920x1080)
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
+#EXTINF:-1 tvg-id="360.ru" tvg-name="360°" tvg-logo="https://i.imgur.com/VTJqdoX.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",360° — резерв 2 (1920x1080)
+https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
+#EXTINF:-1 tvg-id="Zvezda.ru" tvg-name="Zvezda" tvg-logo="https://i.imgur.com/4PAcpfM.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Звезда — резерв 1 (1920x1080)
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 tvg-id="Mir.ru" tvg-name="Mir" tvg-logo="https://i.imgur.com/AqWaJT8.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Мир — резерв 1 (1024x576)
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv2_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="Mir.ru" tvg-name="Mir" tvg-logo="https://i.imgur.com/AqWaJT8.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Мир — резерв 2 (1024x576)
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv3_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="Mir.ru" tvg-name="Mir" tvg-logo="https://i.imgur.com/AqWaJT8.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Мир — резерв 3 (1024x576)
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv7_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="NTV" tvg-logo="https://i.imgur.com/9r1BKzK.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",НТВ — резерв 1 (1920x1080)
+https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="NTV" tvg-logo="https://i.imgur.com/9r1BKzK.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",НТВ — резерв 2 (1920x1080)
+https://cdn.ntv.ru/ntv0/playlist.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="NTV" tvg-logo="https://i.imgur.com/9r1BKzK.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",НТВ — резерв 3 (1280x720)
+https://cdn.ntv.ru/ntv-spb/index.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="NTV" tvg-logo="https://i.imgur.com/9r1BKzK.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",НТВ — резерв 4 (1024x576)
+https://cdn.ntv.ru/ntv1/playlist.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="NTV" tvg-logo="https://i.imgur.com/9r1BKzK.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",НТВ — резерв 5 (1024x576)
+https://cdn.ntv.ru/ntv2/playlist.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="NTV" tvg-logo="https://i.imgur.com/9r1BKzK.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",НТВ — резерв 6 (1024x576)
+https://cdn.ntv.ru/ntv4/playlist.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="NTV" tvg-logo="https://i.imgur.com/9r1BKzK.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",НТВ — резерв 7 (1024x576)
+https://cdn.ntv.ru/ntv7/playlist.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 1 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/arhangelsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 2 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/astrahan/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 3 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/belgorod/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 4 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 5 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/bryansk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 6 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 7 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/chita/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 8 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/ekaterinburg/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 9 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 10 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/ivanovo/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 11 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/kaliningrad/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 12 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/kaluga/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 13 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/kazan/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 14 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/kemerovo/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 15 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/kirov/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 16 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/kisil/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 17 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/kostroma/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 18 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/kurgan/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 19 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/lipetsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 20 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/magadan/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 21 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 22 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/nalchik/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 23 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/novosibirsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 24 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/omsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 25 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/orel/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 26 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/orenburg/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 27 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/penza/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 28 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/petropavlosk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 29 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/petrozavodsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 30 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/pskov/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 31 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/rostovdon/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 32 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/ryazan/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 33 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/saransk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 34 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/saratov/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 35 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/smolensk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 36 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/spb/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 37 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/tambov/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 38 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/tomsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 39 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/tula/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 40 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/tver/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 41 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/ugnosahalinsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 42 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/ulanude/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 43 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/velikiy-novgorod/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 44 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 45 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/vladimir/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 46 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 47 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/voroneg/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 48 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/yakutsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 49 (1920x1080)
+http://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 50 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/4/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 51 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/5/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 52 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/6/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 53 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/7/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 54 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/8/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 55 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/9/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 56 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 57 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/astrahan/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 58 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/belgorod/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 59 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 60 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/bryansk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 61 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 62 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/chita/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 63 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/ekaterinburg/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 64 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 65 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/ivanovo/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 66 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 67 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/kaluga/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 68 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/kazan/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 69 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/kemerovo/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 70 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/kirov/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 71 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/kisil/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 72 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/kostroma/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 73 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/kurgan/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 74 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/lipetsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 75 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/magadan/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 76 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 77 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/nalchik/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 78 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 79 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/omsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 80 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/orel/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 81 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/orenburg/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 82 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/penza/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 83 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/petropavlosk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 84 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/petrozavodsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 85 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/pskov/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 86 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/rostovdon/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 87 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/ryazan/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 88 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/saransk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 89 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/saratov/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 90 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/smolensk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 91 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/spb/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 92 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/tambov/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 93 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/tomsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 94 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/tula/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 95 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/tver/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 96 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/ugnosahalinsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 97 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/ulanude/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 98 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/velikiy-novgorod/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 99 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 100 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/vladimir/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 101 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/voroneg/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 102 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/yakutsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 103 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 104 (1920x1080)
+https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 105 (1920x1080)
+https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 106 (1920x1080)
+https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 107 (1920x1080)
+https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 108 (1920x1080)
+https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 109 (1920x1080)
+https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 110 (1920x1080)
+https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 111 (1920x1080)
+https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 112 (1920x1080)
+https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 113 (1920x1080)
+https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 114 (1920x1080)
+https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 115 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/HO3gcQAHbok/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 116 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/HO4y0CelYt0/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 117 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/abakan/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 118 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/anadyr/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 119 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/barnaul/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 120 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 121 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/cherkessk/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 122 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/elista/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 123 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/gornoaltaysk/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 124 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/grozniy/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 125 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/hantimansisk/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 126 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/igevsk/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 127 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/irkutsk/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 128 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/krasnodar/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 129 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 130 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/kursk/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 131 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/mahachkala/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 132 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/murmansk/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 133 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/nazran/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 134 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 135 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/perm/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 136 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/salehad/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 137 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/samara/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 138 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/siktivkar/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 139 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/simferopol/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 140 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/sochi/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 141 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/stavropol/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 142 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/tumen/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 143 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/ufa/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 144 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/ulyanovsk/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 145 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/vladivostok/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 146 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/vologda/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" tvg-logo="https://i.imgur.com/Osd2JHL.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",Россия-1 — резерв 147 (1024x576)
+https://live-gtrk.smotrim.ru/vgtrk/yaroslavl/russia1-sd/index.m3u8
+#EXTINF:-1 tvg-id="RTRPlaneta.ru" tvg-name="RTR-Planeta" tvg-logo="https://i.imgur.com/0YEahxs.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",РТР-Планета — резерв 1 (1280x720)
+https://stream.smotrim.ru/hls/planeta_rtr_asia/playlist.m3u8?entity=channel&id=511&sign=d1fe06cd922b67e412719536998fa43d
+#EXTINF:-1 tvg-id="RTRPlaneta.ru" tvg-name="RTR-Planeta" tvg-logo="https://i.imgur.com/0YEahxs.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",РТР-Планета — резерв 2 (1280x720)
+https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410
+#EXTINF:-1 tvg-id="RTRPlaneta.ru" tvg-name="RTR-Planeta" tvg-logo="https://i.imgur.com/0YEahxs.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Общие · резерв",РТР-Планета — резерв 3 (1280x720)
+https://stream.smotrim.ru/hls/planeta_rtr_usa/playlist.m3u8?entity=channel&id=513&sign=3ac5d8e2db71ef7fc3d4becbff7512d8
+#EXTINF:-1 tvg-id="Channel12.ru" tvg-name="Channel 12" tvg-logo="https://i.imgur.com/OA9hm6e.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Региональные · резерв",12 канал — резерв 1 (1920x1080)
+https://12channel.bonus-tv.ru/cdn/12channel_blackout/playlist.m3u8
+#EXTINF:-1 tvg-id="Arkhyz24.ru" tvg-name="Arkhyz 24" tvg-logo="https://i.imgur.com/blAtdkJ.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Региональные · резерв",Архыз 24 — резерв 1 (1920x1080)
+https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
+#EXTINF:-1 tvg-id="Volgograd24.ru" tvg-name="Volgograd 24" tvg-logo="https://i.imgur.com/gFMnaU5.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Региональные · резерв",Волгоград 24 — резерв 1 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8
+#EXTINF:-1 tvg-id="NizhniyNovgorod24.ru" tvg-name="Nizhniy Novgorod 24" tvg-logo="https://i.imgur.com/ZWgPVIC.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Региональные · резерв",Нижний Новгород 24 — резерв 1 (1280x720)
+https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
+#EXTINF:-1 tvg-id="Prodvizhenie.ru" tvg-name="Prodvizhenie" tvg-logo="https://i.imgur.com/KlsnfG9.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Региональные · резерв",Продвижение — резерв 1 (1024x576)
+http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
+#EXTINF:-1 tvg-id="Sibir24.ru" tvg-name="Sibir 24" tvg-logo="https://i.imgur.com/jgwQPl0.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Региональные · резерв",Сибирь 24 — резерв 1 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8
+#EXTINF:-1 tvg-id="TelekanalKrasnodar.ru" tvg-name="Telekanal Krasnodar" tvg-logo="https://i.imgur.com/YVtutzp.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Региональные · резерв",Телеканал Краснодар — резерв 1 (1024x576)
+https://krasnodar.mediacdn.ru/live/cdn/krasnodar/playlist.m3u8
+#EXTINF:-1 tvg-id="Tolk.ru" tvg-name="Tolk" tvg-logo="https://i.imgur.com/l7JZ79P.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Региональные · резерв",Толк — резерв 1 (1280x720)
+http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Klassika.ru" tvg-name="Smotrim 100% Klassika" tvg-logo="https://i.imgur.com/aASNpKq.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Кино · резерв",Смотрим 100% Классика — резерв 1 (1920x1080)
+https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Lyubov.ru" tvg-name="Smotrim 100% Lyubov" tvg-logo="https://i.imgur.com/4EFh0nu.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Сериалы · резерв",Смотрим 100% Любовь — резерв 1 (1280x720)
+https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Muzhskoe.ru" tvg-name="Smotrim 100% Muzhskoe" tvg-logo="https://i.imgur.com/UY3fjYU.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Сериалы · резерв",Смотрим 100% Мужское — резерв 1 (1920x1080)
+https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
+#EXTINF:-1 tvg-id="RadostMoya.ru" tvg-name="Radost Moya" tvg-logo="https://i.imgur.com/B5FA62o.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Детские · резерв",Радость моя — резерв 1 (1024x576)
+https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Detskoe.ru" tvg-name="Smotrim 100% Detskoe" tvg-logo="https://i.imgur.com/1hsNeTa.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Детские · резерв",Смотрим 100% Детское — резерв 1 (1920x1080)
+https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Solnce.ru" tvg-name="Solnce" tvg-logo="https://i.imgur.com/HCefxaK.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Детские · резерв",Солнце — резерв 1 (1024x576)
+http://tv.mediacdn.ru/live/solntse/playlist.m3u8
+#EXTINF:-1 tvg-id="FONTV.ru" tvg-name="FON TV" tvg-logo="https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ" tvg-country="RU" tvg-language="Russian" group-title="Русские · Спорт · резерв",FON TV — резерв 1 (1920x1080)
+https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
+#EXTINF:-1 tvg-id="StranaFM.ru" tvg-name="Strana FM" tvg-logo="https://i.imgur.com/WsPlKJJ.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Музыка · резерв",Страна FM — резерв 1 (1280x720)
+http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="UniverTV.ru" tvg-name="Univer TV" tvg-logo="https://i.imgur.com/r3u0mxr.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Познавательные · резерв",Univer TV — резерв 1 (1920x1080)
+https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Prosveshchenie.ru" tvg-name="Prosveshchenie" tvg-logo="https://i.imgur.com/uppFhhq.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Познавательные · резерв",Просвещение — резерв 1 (720x576)
+https://cdn-01.bonus-tv.ru/prosveschenie_edge/playlist.m3u8
+#EXTINF:-1 tvg-id="RZDTV.ru" tvg-name="RZD TV" tvg-logo="https://i.imgur.com/lf1r9L6.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Познавательные · резерв",РЖД ТВ — резерв 1 (1024x576)
+http://hls.tva.cdnvideo.ru/tva/tva.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Fakty.ru" tvg-name="Smotrim 100% Fakty" tvg-logo="https://i.imgur.com/dB3cJzO.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Познавательные · резерв",Смотрим 100% Факты — резерв 1 (1920x1080)
+https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8
+#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Культура · резерв",Россия К HD — резерв 1 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/2/kultura-hd/index.m3u8
+#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Культура · резерв",Россия К HD — резерв 2 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/4/kultura-hd/index.m3u8
+#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Культура · резерв",Россия К HD — резерв 3 (1920x1080)
+https://live-gtrk.smotrim.ru/vgtrk/7/kultura-hd/index.m3u8
+#EXTINF:-1 tvg-id="U.ru" tvg-name="U" tvg-logo="https://i.imgur.com/KDZvt0Q.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Развлечения · резерв",U — резерв 1 (1280x720)
+https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
+#EXTINF:-1 tvg-id="Smotrim100Prazdnik.ru" tvg-name="Smotrim 100% Prazdnik" tvg-logo="https://i.imgur.com/NEcqFse.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Развлечения · резерв",Смотрим 100% Праздник — резерв 1 (1920x1080)
+https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
+#EXTINF:-1 tvg-id="HopeChannelRussia.ru" tvg-name="Hope Channel Russia" tvg-logo="https://i.imgur.com/ah6VnFJ.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Религия · резерв",Надежда — резерв 1 (1280x720)
+https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:-1 tvg-id="ShoppingLive.ru" tvg-name="Shopping Live" tvg-logo="https://i.imgur.com/EMmGnjV.png" tvg-country="RU" tvg-language="Russian" group-title="Русские · Магазины · резерв",Shopping Live — резерв 1 (720x576)
+http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
+#EXTINF:-1 tvg-id="yerevantv.am" tvg-name="Yerevan TV" tvg-country="AM" tvg-language="Armenian" group-title="Армянские · Общие · резерв",Yerevan TV — резерв 1 (1280x720)
+https://cdn.hayastantv.com:8088/nor-hayastan/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="FirstChannelNews.am" tvg-name="First Channel News" tvg-logo="https://i.imgur.com/RlYJUH4.png" tvg-country="AM" tvg-language="Armenian" group-title="Армянские · Новости · резерв",First Channel News — резерв 1 (1920x1080)
+https://amtv.tulixcdn.com/amtv3/am3abr/index.m3u8
+#EXTINF:-1 tvg-id="FirstChannelNews.am" tvg-name="First Channel News" tvg-logo="https://i.imgur.com/RlYJUH4.png" tvg-country="AM" tvg-language="Armenian" group-title="Армянские · Новости · резерв",First Channel News — резерв 2 (1920x1080)
+https://amtvusdvr.tulix.tv/am3abr/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="ShoghakatTV.am" tvg-name="Shoghakat TV" tvg-logo="https://i.imgur.com/U6Bs4wt.png" tvg-country="AM" tvg-language="Armenian" group-title="Армянские · Культура и религия · резерв",Shoghakat TV — резерв 1 (854x480)
+https://cdn.hayastantv.com:8088/shoghakat/index.m3u8

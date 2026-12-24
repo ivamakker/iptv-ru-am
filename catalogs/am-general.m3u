@@ -1,0 +1,14 @@
+#EXTM3U
+# Армянские · Общие — 4 каналов (из основного плейлиста)
+# Проверено: 2026-12-25 (ffmpeg decode + HLS-сегменты; см. docs/VALIDATION.md)
+# Репозиторий: https://github.com/ivamakker/iptv-ru-am
+# Права на каналы, логотипы и контент принадлежат вещателям; файл содержит только публичные ссылки.
+# Полный плейлист: ../iptv-ru-am.m3u | Источники: ../docs/SOURCES.md
+#EXTINF:-1 tvg-id="Armenia1.am" tvg-name="Armenia 1 (H1)" tvg-logo="https://i.imgur.com/HIwJ4lc.png" tvg-country="AM" tvg-language="Armenian" tvg-chno="214" group-title="Армянские · Общие",Armenia 1 (H1)
+https://dash2.antik.sk/live/test_armenia/playlist.m3u8
+#EXTINF:-1 tvg-id="FirstChannelInternational.am" tvg-name="First Channel International" tvg-logo="https://m3uplayerpro.com/assets/logos/armenia-1.webp" tvg-country="AM" tvg-language="Armenian" tvg-chno="215" group-title="Армянские · Общие",First Channel International
+https://amtv.tulixcdn.com/amtv2/am2abr/index.m3u8
+#EXTINF:-1 tvg-id="ShantTV.am" tvg-name="Shant TV" tvg-logo="https://i.imgur.com/AyitGj7.png" tvg-country="AM" tvg-language="Armenian" tvg-chno="216" group-title="Армянские · Общие",Shant TV
+http://ott.watch/stream/7EXD3V8PQV/37.m3u8
+#EXTINF:-1 tvg-id="yerevantv.am" tvg-name="Yerevan TV" tvg-country="AM" tvg-language="Armenian" tvg-chno="217" group-title="Армянские · Общие",Yerevan TV
+https://cdn.hayastantv.com:8088/nor-hayastan/index.m3u8

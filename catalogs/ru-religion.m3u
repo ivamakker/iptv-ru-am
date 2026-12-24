@@ -1,0 +1,26 @@
+#EXTM3U
+# Русские · Религия — 10 каналов (из основного плейлиста)
+# Проверено: 2026-12-25 (ffmpeg decode + HLS-сегменты; см. docs/VALIDATION.md)
+# Репозиторий: https://github.com/ivamakker/iptv-ru-am
+# Права на каналы, логотипы и контент принадлежат вещателям; файл содержит только публичные ссылки.
+# Полный плейлист: ../iptv-ru-am.m3u | Источники: ../docs/SOURCES.md
+#EXTINF:-1 tvg-id="AngelTV.in" tvg-name="Angel TV (Русский)" tvg-logo="https://i.imgur.com/qKLEGU7.png" tvg-country="IN" tvg-language="Russian" tvg-chno="199" group-title="Русские · Религия",Angel TV (Русский)
+https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8
+#EXTINF:-1 tvg-id="TBNBaltia.ee" tvg-name="TBN Baltia" tvg-logo="https://i.imgur.com/rKBaK56.png" tvg-country="EE" tvg-language="Russian" tvg-chno="200" group-title="Русские · Религия",TBN Baltia
+http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8
+#EXTINF:-1 tvg-id="ManaTserkovOnlayn.pt" tvg-name="Mana Tserkov' Onlayn" tvg-logo="https://i.imgur.com/PruXLqS.png" tvg-country="PT" tvg-language="Russian" tvg-chno="201" group-title="Русские · Религия",Мана Церковь Онлайн
+https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="HopeChannelRussia.ru" tvg-name="Hope Channel Russia" tvg-logo="https://i.imgur.com/ah6VnFJ.png" tvg-country="RU" tvg-language="Russian" tvg-chno="202" group-title="Русские · Религия",Надежда
+https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:-1 tvg-id="Soyuz.ru" tvg-name="Soyuz" tvg-logo="https://i.imgur.com/w3OewHc.png" tvg-country="RU" tvg-language="Russian" tvg-chno="203" group-title="Русские · Религия",Союз
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 tvg-id="Spas.ru" tvg-name="Spas" tvg-logo="https://i.imgur.com/yY39nMg.png" tvg-country="RU" tvg-language="Russian" tvg-chno="204" group-title="Русские · Религия",Спас
+https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
+#EXTINF:-1 tvg-id="TVManaRusskiy.pt" tvg-name="TV Mana Russkiy" tvg-logo="https://i.imgur.com/fACHqmY.png" tvg-country="PT" tvg-language="Russian" tvg-chno="205" group-title="Русские · Религия",ТВ МАНА Русский
+https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="3ABNRussia.ru" tvg-name="3ABN Russia" tvg-logo="https://i.imgur.com/4fhBbam.png" tvg-country="RU" tvg-language="Russian" tvg-chno="206" group-title="Русские · Религия",Три Ангела
+https://hls.tv.3angels.ru/stream.m3u8
+#EXTINF:-1 tvg-id="HuzurTV.ru" tvg-name="Huzur TV" tvg-logo="https://i.imgur.com/Abg1fct.png" tvg-country="RU" tvg-language="Russian" tvg-chno="207" group-title="Русские · Религия",Хузур ТВ
+https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="TsargradTV.ru" tvg-name="Tsargrad TV" tvg-logo="https://i.imgur.com/34RINpb.png" tvg-country="RU" tvg-language="Russian" tvg-chno="208" group-title="Русские · Религия",Царьград ТВ
+https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https

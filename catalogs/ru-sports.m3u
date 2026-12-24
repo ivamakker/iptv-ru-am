@@ -1,0 +1,14 @@
+#EXTM3U
+# Русские · Спорт — 4 каналов (из основного плейлиста)
+# Проверено: 2026-12-25 (ffmpeg decode + HLS-сегменты; см. docs/VALIDATION.md)
+# Репозиторий: https://github.com/ivamakker/iptv-ru-am
+# Права на каналы, логотипы и контент принадлежат вещателям; файл содержит только публичные ссылки.
+# Полный плейлист: ../iptv-ru-am.m3u | Источники: ../docs/SOURCES.md
+#EXTINF:-1 tvg-id="FONTV.ru" tvg-name="FON TV" tvg-logo="https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ" tvg-country="RU" tvg-language="Russian" tvg-chno="165" group-title="Русские · Спорт",FON TV
+https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
+#EXTINF:-1 tvg-id="Volleyball.ru" tvg-name="Volleyball" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png" tvg-country="RU" tvg-language="Russian" tvg-chno="166" group-title="Русские · Спорт",Волейбол
+https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
+#EXTINF:-1 tvg-id="sporttv-by.by" tvg-name="Sport TV (Belarus)" tvg-country="BY" tvg-language="Russian" tvg-chno="167" group-title="Русские · Спорт",Спорт ТВ (Беларусь)
+http://media1.skifnet.by/sporttv/index.m3u8
+#EXTINF:-1 tvg-id="Sportivnyy.ru" tvg-name="Sportivnyy" tvg-logo="https://i.imgur.com/ujS6mMo.png" tvg-country="RU" tvg-language="Russian" tvg-chno="168" group-title="Русские · Спорт",Спортивный
+https://live-3.otcnet.ru/sportivny/index.m3u8

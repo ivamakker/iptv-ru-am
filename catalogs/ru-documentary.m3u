@@ -1,0 +1,24 @@
+#EXTM3U
+# Русские · Познавательные — 9 каналов (из основного плейлиста)
+# Проверено: 2026-12-25 (ffmpeg decode + HLS-сегменты; см. docs/VALIDATION.md)
+# Репозиторий: https://github.com/ivamakker/iptv-ru-am
+# Права на каналы, логотипы и контент принадлежат вещателям; файл содержит только публичные ссылки.
+# Полный плейлист: ../iptv-ru-am.m3u | Источники: ../docs/SOURCES.md
+#EXTINF:-1 tvg-id="RTDocumentary.ru" tvg-name="RT Documentary" tvg-logo="https://i.imgur.com/aeu5zIC.png" tvg-country="RU" tvg-language="Russian" tvg-chno="174" group-title="Русские · Познавательные",RTД
+https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+#EXTINF:-1 tvg-id="UniverTV.ru" tvg-name="Univer TV" tvg-logo="https://i.imgur.com/r3u0mxr.png" tvg-country="RU" tvg-language="Russian" tvg-chno="175" group-title="Русские · Познавательные",Univer TV
+https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="NashaTema.ru" tvg-name="Nasha Tema" tvg-logo="https://i.imgur.com/67ZVDKW.png" tvg-country="RU" tvg-language="Russian" tvg-chno="176" group-title="Русские · Познавательные",Наша Тема
+https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru" tvg-name="Unknown Russia" tvg-logo="https://i.imgur.com/W7ste2f.png" tvg-country="RU" tvg-language="Russian" tvg-chno="177" group-title="Русские · Познавательные",Неизвестная Россия
+https://cdn.ntv.ru/unknown_russia/playlist.m3u8
+#EXTINF:-1 tvg-id="NTVSledstviyeveli.ru" tvg-name="NTV Sledstviye veli" tvg-logo="https://image.tmdb.org/t/p/original/qGCnptpQ9slUAoZ7e5y1Dk4TtjJ.png" tvg-country="RU" tvg-language="Russian" tvg-chno="178" group-title="Русские · Познавательные",НТВ Следствие вели…
+https://cdn-dvr.ntv.ru/sledstvie/index.m3u8
+#EXTINF:-1 tvg-id="NTVStyle.ru" tvg-name="NTV Style" tvg-logo="https://i.imgur.com/rX6K6qT.png" tvg-country="RU" tvg-language="Russian" tvg-chno="179" group-title="Русские · Познавательные",НТВ Стиль
+https://cdn.ntv.ru/th_style/playlist.m3u8
+#EXTINF:-1 tvg-id="Prosveshchenie.ru" tvg-name="Prosveshchenie" tvg-logo="https://i.imgur.com/uppFhhq.png" tvg-country="RU" tvg-language="Russian" tvg-chno="180" group-title="Русские · Познавательные",Просвещение
+http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
+#EXTINF:-1 tvg-id="RZDTV.ru" tvg-name="RZD TV" tvg-logo="https://i.imgur.com/lf1r9L6.png" tvg-country="RU" tvg-language="Russian" tvg-chno="181" group-title="Русские · Познавательные",РЖД ТВ
+http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Fakty.ru" tvg-name="Smotrim 100% Fakty" tvg-logo="https://i.imgur.com/dB3cJzO.png" tvg-country="RU" tvg-language="Russian" tvg-chno="182" group-title="Русские · Познавательные",Смотрим 100% Факты
+https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8

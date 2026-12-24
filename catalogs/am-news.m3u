@@ -1,0 +1,8 @@
+#EXTM3U
+# Армянские · Новости — 1 каналов (из основного плейлиста)
+# Проверено: 2026-12-25 (ffmpeg decode + HLS-сегменты; см. docs/VALIDATION.md)
+# Репозиторий: https://github.com/ivamakker/iptv-ru-am
+# Права на каналы, логотипы и контент принадлежат вещателям; файл содержит только публичные ссылки.
+# Полный плейлист: ../iptv-ru-am.m3u | Источники: ../docs/SOURCES.md
+#EXTINF:-1 tvg-id="FirstChannelNews.am" tvg-name="First Channel News" tvg-logo="https://i.imgur.com/RlYJUH4.png" tvg-country="AM" tvg-language="Armenian" tvg-chno="218" group-title="Армянские · Новости",First Channel News
+https://amtvusdvr.tulix.tv/am3abr/index.m3u8

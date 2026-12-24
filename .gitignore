@@ -1,0 +1,10 @@
+# Internal working data — deliberately not published:
+# raw candidate pools contain rejected/paywalled restream URLs; research notes
+# include ephemeral signed links.
+data/
+research/
+tools/
+.tmp/
+__pycache__/
+*.pyc
+*.log

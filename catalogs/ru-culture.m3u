@@ -1,0 +1,14 @@
+#EXTM3U
+# Русские · Культура — 4 каналов (из основного плейлиста)
+# Проверено: 2026-12-25 (ffmpeg decode + HLS-сегменты; см. docs/VALIDATION.md)
+# Репозиторий: https://github.com/ivamakker/iptv-ru-am
+# Права на каналы, логотипы и контент принадлежат вещателям; файл содержит только публичные ссылки.
+# Полный плейлист: ../iptv-ru-am.m3u | Источники: ../docs/SOURCES.md
+#EXTINF:-1 tvg-id="PatefonaTV.il" tvg-name="Patefona TV" tvg-logo="https://patefona.com/img/icon-512.png" tvg-country="IL" tvg-language="Russian" tvg-chno="183" group-title="Русские · Культура",Patefona TV
+https://tv.patefona.com/tv/live.m3u8
+#EXTINF:-1 tvg-id="Madaniyat.kg" tvg-name="Madaniyat" tvg-logo="https://i.imgur.com/nMbzmos.png" tvg-country="KG" tvg-language="Russian" tvg-chno="184" group-title="Русские · Культура",Маданият
+https://stream.utrk.kg/tv/madanyat/playlist.m3u8
+#EXTINF:-1 tvg-id="Ministerstvoidey.ru" tvg-name="Ministerstvo idey" tvg-logo="https://minidey.ru/media/images/minidey_banner.png" tvg-country="RU" tvg-language="Russian" tvg-chno="185" group-title="Русские · Культура",Министерство идей
+https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
+#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" tvg-country="RU" tvg-language="Russian" tvg-chno="186" group-title="Русские · Культура",Россия К HD
+https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8

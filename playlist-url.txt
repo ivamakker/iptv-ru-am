@@ -1,0 +1,3 @@
+https://raw.githubusercontent.com/ivamakker/iptv-ru-am/main/iptv-ru-am.m3u
+https://cdn.jsdelivr.net/gh/ivamakker/iptv-ru-am@main/iptv-ru-am.m3u
+https://github.com/ivamakker/iptv-ru-am/blob/main/iptv-ru-am.m3u

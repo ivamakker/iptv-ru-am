@@ -1,0 +1,38 @@
+#EXTM3U
+# IPTV RU + AM — низкокачественный официальный резерв (15 каналов)
+# Проверено: 2026-12-25 (ffmpeg decode + HLS-сегменты; см. docs/VALIDATION.md)
+# Репозиторий: https://github.com/ivamakker/iptv-ru-am
+# Права на каналы, логотипы и контент принадлежат вещателям; файл содержит только публичные ссылки.
+# Сюда вынесены официальные потоки <480p (в основном NTV Air 270x152: Первый канал, ТНТ, СТС, РЕН ТВ, ТВ-3, Пятница!, Матч ТВ, ОТР и др.).
+# Основной плейлист: ../iptv-ru-am.m3u. Низкое качество — осознанный компромисс ради официального источника.
+#EXTINF:-1 tvg-id="DanceHits80.ru" tvg-name="DanceHits80" tvg-logo="https://i.imgur.com/uMw3kks.png" tvg-country="RU" tvg-language="Russian" tvg-chno="1001" group-title="Русские · Резерв (низкое качество)",DanceHits80 (резерв)
+http://dancehits80.denvs.ru:8080/index.m3u8
+#EXTINF:-1 tvg-id="LifeTV.ee" tvg-name="Life TV" tvg-logo="https://i.imgur.com/JhrTB82.png" tvg-country="EE" tvg-language="Russian" tvg-chno="1002" group-title="Русские · Резерв (низкое качество)",Life TV (резерв)
+https://lifetv.bitflip.ee/live/stream1.m3u8
+#EXTINF:-1 tvg-id="Domashniy.ru" tvg-name="Domashniy" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg" tvg-country="RU" tvg-language="Russian" tvg-chno="1003" group-title="Русские · Резерв (низкое качество)",Домашний (резерв)
+https://cdn.ntv.ru/vitrina1/index.m3u8
+#EXTINF:-1 tvg-id="Kuban24.ru" tvg-name="Kuban 24" tvg-logo="https://i.imgur.com/atzrXcz.png" tvg-country="RU" tvg-language="Russian" tvg-chno="1004" group-title="Русские · Резерв (низкое качество)",Кубань 24 (резерв)
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
+#EXTINF:-1 tvg-id="Match.ru" tvg-name="Match TV" tvg-logo="https://i.imgur.com/iKZvKyP.png" tvg-country="RU" tvg-language="Russian" tvg-chno="1005" group-title="Русские · Резерв (низкое качество)",Матч ТВ (резерв)
+https://cdn.ntv.ru/vitrina4/index.m3u8
+#EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" tvg-logo="https://i.imgur.com/BtqrHmz.png" tvg-country="RU" tvg-language="Russian" tvg-chno="1006" group-title="Русские · Резерв (низкое качество)",Муз-ТВ (резерв)
+https://cdn.ntv.ru/vitrina5/index.m3u8
+#EXTINF:-1 tvg-id="OTR.ru" tvg-name="OTR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/OTR_2025_logo.svg" tvg-country="RU" tvg-language="Russian" tvg-chno="1007" group-title="Русские · Резерв (низкое качество)",ОТР (резерв)
+https://cdn.ntv.ru/vitrina19/index.m3u8
+#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="Channel One" tvg-logo="https://i.imgur.com/RUSX0rX.png" tvg-country="RU" tvg-language="Russian" tvg-chno="1008" group-title="Русские · Резерв (низкое качество)",Первый канал (резерв)
+https://cdn.ntv.ru/vitrina18/index.m3u8
+#EXTINF:-1 tvg-id="Friday.ru" tvg-name="Friday!" tvg-logo="https://i.imgur.com/UfmlXxe.png" tvg-country="RU" tvg-language="Russian" tvg-chno="1009" group-title="Русские · Резерв (низкое качество)",Пятница! (резерв)
+https://cdn.ntv.ru/vitrina7/index.m3u8
+#EXTINF:-1 tvg-id="Channel5.ru" tvg-name="Channel 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png" tvg-country="RU" tvg-language="Russian" tvg-chno="1010" group-title="Русские · Резерв (низкое качество)",Пятый канал (резерв)
+https://cdn.ntv.ru/vitrina8/index.m3u8
+#EXTINF:-1 tvg-id="rbc-kuban.ru" tvg-name="RBC Kuban" tvg-country="RU" tvg-language="Russian" tvg-chno="1011" group-title="Русские · Резерв (низкое качество)",РБК Кубань (Краснодар) (резерв)
+https://online-video.rbc.ru/kuban/0_65d680fe/chunklist.m3u8
+#EXTINF:-1 tvg-id="RENTV.ru" tvg-name="REN TV" tvg-logo="https://i.imgur.com/0Tu5lte.png" tvg-country="RU" tvg-language="Russian" tvg-chno="1012" group-title="Русские · Резерв (низкое качество)",РЕН ТВ (резерв)
+https://cdn.ntv.ru/vitrina9/index.m3u8
+#EXTINF:-1 tvg-id="STS.ru" tvg-name="STS" tvg-logo="https://i.imgur.com/ilUzAeb.png" tvg-country="RU" tvg-language="Russian" tvg-chno="1013" group-title="Русские · Резерв (низкое качество)",СТС (резерв)
+https://cdn.ntv.ru/vitrina14/index.m3u8
+#EXTINF:-1 tvg-id="TV3.ru" tvg-name="TV-3" tvg-logo="https://i.imgur.com/JLAvq8O.png" tvg-country="RU" tvg-language="Russian" tvg-chno="1014" group-title="Русские · Резерв (низкое качество)",ТВ-3 (резерв)
+https://cdn.ntv.ru/vitrina16/index.m3u8
+#EXTINF:-1 tvg-id="TNT.ru" tvg-name="TNT" tvg-logo="https://i.ibb.co/HDmdRFR1/N-Baltic-2025.webp" tvg-country="RU" tvg-language="Russian" tvg-chno="1015" group-title="Русские · Резерв (низкое качество)",ТНТ (резерв)
+https://cdn.ntv.ru/vitrina17/index.m3u8
